@@ -32,8 +32,9 @@ list items, or core/support separation.
 Avoid over-prescribing methods or steps when stating the intent or
 boundary is enough.
 
-Avoid duplicating what is already stated elsewhere in the prompt or in
-a referenced source.
+Avoid duplicating what is already stated within the same prompt or in
+sources the same agent already reads; do not couple separate prompts
+together just to avoid repetition.
 
 Preserve wording that already serves its purpose; remove wording that
 is redundant, harmful, or no longer needed.
