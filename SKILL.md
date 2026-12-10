@@ -29,8 +29,8 @@ them—whether a phrase, sentence, or whole item—using bold or other
 appropriate formatting or structure, such as italics, headings, separate
 list items, or core/support separation.
 
-Avoid over-prescribing methods or steps when stating the intent or
-boundary is enough.
+Avoid specifying or constraining more than is needed for the intended
+result.
 
 Avoid duplicating what is already stated within the same prompt or in
 sources the same agent already reads; do not couple separate prompts
