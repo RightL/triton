@@ -23,8 +23,14 @@ results, with these qualities:
    instructions can be added, removed, or replaced for different models
    without reworking unrelated parts of the prompt.**
 
-Strongly prefer highlighting stable or essential guidance using bold
-or other appropriate formatting or structure, such as italics, headings,
-separate list items, or core/support separation.
+Keep stable or essential parts of the prompt distinct from less stable
+parts rather than coupling them together. Strongly prefer highlighting
+them—whether a phrase, sentence, or whole item—using bold or other
+appropriate formatting or structure, such as italics, headings, separate
+list items, or core/support separation.
 
-Preserve wording that already serves its purpose.
+Avoid over-prescribing methods or steps when stating the intent or
+boundary is enough.
+
+Preserve wording that already serves its purpose, and remove wording
+when it is clearly redundant, harmful, or no longer needed.

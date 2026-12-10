@@ -19,4 +19,4 @@ Example requests:
 
 > Use Triton to improve this prompt. The specific problem I observed is: ...
 
-Triton strongly recommends highlighting stable or essential guidance through suitable formatting or structure. Preserve wording that already serves its purpose.
+Triton keeps stable or essential parts of the prompt distinct from less stable parts through suitable formatting or structure, and avoids over-prescribing methods or steps when stating the intent or boundary is enough. Preserve wording that already serves its purpose, and remove wording when it is clearly redundant, harmful, or no longer needed.
