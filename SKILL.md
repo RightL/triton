@@ -24,10 +24,10 @@ results, with these qualities:
    without reworking unrelated parts of the prompt.**
 
 Keep stable or essential parts of the prompt distinct from less stable
-parts rather than coupling them together. Strongly prefer highlighting
-them—whether a phrase, sentence, or whole item—using bold or other
-appropriate formatting or structure, such as italics, headings, separate
-list items, or core/support separation.
+parts rather than coupling them together. Strongly prefer making the
+distinction clear—whether at the level of a phrase, sentence, or whole
+item—using bold or other appropriate formatting or structure, such as
+italics, headings, separate list items, or core/support separation.
 
 Avoid specifying or constraining more than is needed for the intended
 result.
