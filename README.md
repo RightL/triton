@@ -19,4 +19,4 @@ Example requests:
 
 > Use Triton to improve this prompt. The specific problem I observed is: ...
 
-Triton keeps stable or essential parts of the prompt distinct from less stable parts through suitable formatting or structure, avoids specifying or constraining more than is needed for the intended result, and avoids duplicating what is already stated within the same prompt or in sources the same agent already reads without coupling separate prompts together. Preserve wording that already serves its purpose; remove wording that is redundant, harmful, or no longer needed.
+Triton keeps stable or essential parts of the prompt distinct from less stable parts through suitable formatting or structure, avoids specifying or constraining more than the target model needs to reliably achieve the intended result, and avoids duplicating what is already stated within the same prompt or in sources the same agent already reads without coupling separate prompts together. Preserve wording that already serves its purpose; remove wording that is redundant, harmful, or no longer needed.

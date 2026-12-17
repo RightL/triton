@@ -29,8 +29,8 @@ distinction clear—whether at the level of a phrase, sentence, or whole
 item—using bold or other appropriate formatting or structure, such as
 italics, headings, separate list items, or core/support separation.
 
-Avoid specifying or constraining more than is needed for the intended
-result.
+Avoid specifying or constraining more than the target model needs
+to reliably achieve the intended result.
 
 Avoid duplicating what is already stated within the same prompt or in
 sources the same agent already reads; do not couple separate prompts
