@@ -1,10 +1,10 @@
 # Triton
 
-Triton is an agent skill for creating and maintaining prompts for large language models (LLMs). It keeps prompts brief and supports stable intent, targeted iteration, and adaptation across models.
+Triton is an agent skill for creating and maintaining prompts for large language models (LLMs). It keeps prompts brief and easy to understand and supports stable intent, targeted iteration, and adaptation across models.
 
 ## Principles
 
-- **Human maintainability:** keep the prompt brief enough to understand, review, and maintain as a whole.
+- **Human maintainability:** keep the prompt brief and easy to understand so people can review and maintain it as a whole.
 - **Stable intent:** some parts should remain stable or change less often as the prompt evolves.
 - **Targeted iteration:** fix the part responsible for an observed problem while preserving guidance that still works.
 - **Adaptability:** keep coupling low so instructions can be added, removed, or replaced for different models without reworking unrelated parts.
