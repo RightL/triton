@@ -8,8 +8,8 @@ description: Create and maintain effective LLM prompts for human maintainability
 Create and maintain prompts that help LLMs achieve the user's intended
 results, with these qualities:
 
-1. **Human maintainability. Keep the prompt brief enough to understand,
-   review, and maintain as a whole.**
+1. **Human maintainability. Keep the prompt brief and easy to understand
+   so people can review and maintain it as a whole.**
 
 2. **Stable intent. Some parts of the prompt should remain stable or
    change less often than others as the prompt evolves.**
